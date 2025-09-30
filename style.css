@@ -1,0 +1,105 @@
+/* Global Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f8ff; /* Light blue background */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+header {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #1e3a8a; /* Dark blue */
+    margin-bottom: 10px;
+}
+
+.welcome-paragraph {
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #666;
+}
+
+/* Navigation Styles */
+.navigation {
+    display: flex; /* Horizontal alignment */
+    justify-content: center;
+    background-color: #ffffff;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.navigation a {
+    display: inline-block;
+    margin: 0 20px;
+    padding: 12px 24px;
+    text-decoration: none;
+    color: #1e3a8a; /* Blue color for links */
+    font-weight: bold;
+    border: 2px solid #1e3a8a;
+    border-radius: 25px;
+    transition: all 0.3s ease; /* Smooth CSS3 transition */
+}
+
+.navigation a:hover {
+    background-color: #1e3a8a; /* Dark blue background on hover */
+    color: #ffffff; /* White text on hover */
+    transform: translateY(-2px); /* Slight lift effect on hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow on hover */
+}
+
+/* Main Content Styles */
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section {
+    margin-bottom: 60px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+    color: #1e3a8a;
+    border-bottom: 2px solid #e0e7ff;
+    padding-bottom: 10px;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navigation {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .navigation a {
+        margin: 10px 0;
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+}
